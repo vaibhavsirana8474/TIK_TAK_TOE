@@ -1,0 +1,76 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(104, 183, 156);
+    text-align: center;
+}
+.heading{
+    margin-top: 10px;
+}
+.main{
+    margin-top: 5px;
+    height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    text-decoration: wavy;
+    font-size: 9vmin;
+    color: rgb(17, 64, 72);
+    background-color: rgb(227, 238, 236);
+    align-items: center;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.4);
+}
+.reset{
+    margin-top: 5px;
+    height: 6vmin;
+    width: 20vmin;
+    font-size: 90%;
+    align-items: center;
+    text-align: center;
+    border-radius: 1vmin;
+    border: none;
+    text-decoration: wavy;
+    font-weight: bolder;
+    color: rgb(247, 244, 244);
+    background-color: rgb(4, 48, 59);
+}
+.winner{
+    height: 14vh;
+    width: 100%;
+}
+.hide{
+    display: none;
+}
+.congrats{
+    color: rgb(237, 7, 7);
+    width: 100%;
+}
+.winbutt{
+    height: 7vmin;
+    width: 100%;
+    border: none;
+    background-color: rgb(104, 183, 156);
+    color: rgb(237, 7, 7);
+    font-size: 140%;
+    font-weight: bolder;
+    align-items: center;
+    text-align: center;
+    text-decoration: wavy;
+}
